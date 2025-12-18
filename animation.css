@@ -1,0 +1,71 @@
+html, body{
+    scroll-behavior: smooth;
+}
+.card-icon{
+    animation: autorotate both ;
+    animation-timeline: view();
+}
+/* @keyframes autorotate {
+    from {
+        transform: rotate(360deg);
+    }
+    to {
+        transform: rotate(0deg);
+    }
+} */
+.autoRotate {
+    animation: rotate both;
+    animation-timeline: view();
+    transform-origin: center;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.card h3 {
+    animation: fadeUp both;
+    animation-timeline: view();
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+.hero-title {
+  display: inline-block;
+  margin: 0 0.5rem;
+
+  animation: backInUp; 
+  animation-duration: 2s; 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
